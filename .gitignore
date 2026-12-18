@@ -1,0 +1,14 @@
+# PlatformIO / VS Code
+firmware/.pio/
+firmware/.vscode/
+.vscode/
+
+# Kişisel / gizli dosyalar — asla depoya girmez
+firmware/ota_secret.ini
+pc-agent/config.json
+pc-agent/shortcuts.json
+pc-agent/*.log
+
+# Python
+__pycache__/
+*.pyc
